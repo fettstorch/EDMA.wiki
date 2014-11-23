@@ -1,3 +1,3 @@
-EDMA - Entwicklung einer Datenbank zur online Messdatenverwaltung und Auswertung
+_EDMA - Entwicklung einer Datenbank zur online Messdatenverwaltung und Auswertung_
 
-Teamprojekt - HTWG Konstanz
+_Teamprojekt - HTWG Konstanz_
