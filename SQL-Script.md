@@ -1,4 +1,4 @@
-Da wir die Datenbank nicht im via Git verwalten, sollte ein SQL Script angelegt werden, welches das Setup für die Datenbank der einzelnen Entwickler durchführt.
+Da wir die Datenbank nicht via Git verwalten, sollte ein SQL Script angelegt werden, welches das Setup für die Datenbank der einzelnen Entwickler durchführt.
 
 Das Script liegt unter **[wo?]/[Scriptname].sql**
 
