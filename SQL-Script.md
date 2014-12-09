@@ -1,6 +1,6 @@
 Da wir die Datenbank nicht via Git verwalten, sollte ein SQL Script angelegt werden, welches das Setup für die Datenbank der einzelnen Entwickler durchführt.
 
-Das Script liegt **[hier](02_Entwurf/re_create_EDMA.sql)**
+Das Script liegt **[hier](../blob/master/02_Entwurf/re_create_EDMA.sql)**
 
 Dies erstellt die Datenbank **EDMA**, alle notwendigen Tabellen und fügt automatisch einige Testdaten (TODO) ein.
 
