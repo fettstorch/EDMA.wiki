@@ -9,6 +9,6 @@ Um die Scripte auf der lokalen Datenbank auszuführen, müssen folgende Schritte
 
 1. Auf der Startseite von PHPMyAdmin den Eintrag "Importieren" in der oberen Navigationsleiste auswählen
 2. Das **re_create_EDMA.sql** auswählen und "OK" klicken. Dadurch wird die Datenbank angelegt.
-3. Um auch die Testdaten zu importieren zu Erst auf die erstellte EDMA-Datenbank gehen und dann wieder auf "Importieren" gehen und **testdaten.sql** auswählen und "OK" klicken.
+3. Um auch die Testdaten zu importieren: zu erst auf die erstellte EDMA-Datenbank und dann wieder auf "Importieren" gehen und **testdaten.sql** auswählen und "OK" klicken.
 
 Damit wird das Setup durchgeführt und die Testdaten werden in die Datenbank eingefügt.
