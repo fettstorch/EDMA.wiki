@@ -5,7 +5,7 @@ Das Script zum importieren der Testdaten ligt **[hier](../blob/master/02_Entwurf
 
 Diese erstellen die Datenbank **EDMA**, alle notwendigen Tabellen und fügen automatisch einige Testdaten ein.
 
-Um die Scripte auf der lokalen Datenbank auszuführen müssen folgende Schritte durchgeführt werden:
+Um die Scripte auf der lokalen Datenbank auszuführen, müssen folgende Schritte durchgeführt werden:
 
 1. Auf der Startseite von PHPMyAdmin den Eintrag "Importieren" in der oberen Navigationsleiste auswählen
 2. Das **re_create_EDMA.sql** auswählen und "OK" klicken. Dadurch wird die Datenbank angelegt.
