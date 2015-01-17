@@ -32,3 +32,6 @@ AND messreihe.datum = '2014-10-14'
 AND metainfo.metaname = 'Material'
 AND messreihe_metainfo.metawert = 'PA6'
 GROUP BY id, sensorname;`
+
+**Hole alle Metanamen und Metawerte zu einer Messreihe**  
+`SELECT metainfo.metaname, messreihe_metainfo.metawert FROM metainfo INNER JOIN messreihe_metainfo ON metainfo.id = messreihe_metainfo.metainfo_id WHERE messreihe_metainfo.messreihe_id = X`
