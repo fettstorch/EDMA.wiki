@@ -9,8 +9,8 @@ INNER JOIN messreihe_metainfo ON metainfo.id = messreihe_metainfo.metainfo_id
 INNER JOIN messreihe ON messreihe_metainfo.messreihe_id = messreihe.id
 WHERE messreihe.projekt_id = 1;`
 
--- Hole alle sensoren der messreihen zu projekt mit id 1 von messreihen vom 14.10.2014 mit Material = PA6
-SELECT sensor.* FROM sensor
+**Hole alle sensoren der messreihen zu projekt mit id 1 von messreihen vom 14.10.2014 mit Material = PA6**  
+`SELECT sensor.* FROM sensor
 WHERE EXISTS (SELECT 5 FROM messung 
 INNER JOIN messreihe on messung.messreihe_id = messreihe.id 
 INNER JOIN messreihe_metainfo on messreihe.id = messreihe_metainfo.messreihe_id
@@ -19,10 +19,10 @@ WHERE messung.sensor_id = sensor.id
 AND messreihe.projekt_id = 1
 AND messreihe.datum = '2014-10-14'
 AND metainfo.metaname = 'Material'
-AND messreihe_metainfo.metawert = 'PA6');
+AND messreihe_metainfo.metawert = 'PA6');`
 
--- Alternative ohne exists
-SELECT sensor.* FROM sensor
+**Alternative ohne exists**  
+`SELECT sensor.* FROM sensor
 INNER JOIN messung on sensor.id = messung.sensor_id
 INNER JOIN messreihe on messung.messreihe_id = messreihe.id
 INNER JOIN messreihe_metainfo on messreihe.id = messreihe_metainfo.messreihe_id
@@ -31,4 +31,4 @@ WHERE messreihe.projekt_id = 1
 AND messreihe.datum = '2014-10-14'
 AND metainfo.metaname = 'Material'
 AND messreihe_metainfo.metawert = 'PA6'
-GROUP BY id, sensorname;
+GROUP BY id, sensorname;`
